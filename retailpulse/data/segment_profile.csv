@@ -1,0 +1,7 @@
+kmeans_cluster,recency_days,frequency,monetary,avg_basket_value,distinct_categories,purchase_rate,customer_tenure_days,churned,customer_count,segment_label
+0,5.0,166.5,731391.1,4391.6,8.0,0.2,727.1,0.0,683,Champions / VIP
+1,10.3,75.5,332560.3,4411.9,8.0,0.1,722.5,0.0,1796,Loyal Regulars
+5,24.4,38.0,172112.2,4537.0,8.0,0.1,680.4,0.0,421,Potential Loyalists
+2,23.7,38.0,162139.2,4279.5,8.0,0.1,720.2,0.0,1619,Potential Loyalists
+4,34.1,33.4,146367.2,4380.7,7.0,0.0,711.9,0.1,302,Dormant / Lapsing
+3,172.1,33.8,145034.5,4289.6,8.0,0.1,714.6,1.0,179,At Risk / Churning

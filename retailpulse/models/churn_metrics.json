@@ -1,0 +1,8 @@
+{
+  "auc_roc": 0.8773,
+  "precision_at_top20": 0.175,
+  "n_train": 4000,
+  "n_test": 1000,
+  "churn_rate": 0.0472,
+  "cutoff_date": "2025-10-02"
+}

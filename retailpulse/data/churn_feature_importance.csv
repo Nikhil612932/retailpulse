@@ -1,0 +1,12 @@
+feature,mean_abs_shap
+recency_days,1.0113314
+frequency,0.92487204
+purchase_rate,0.88916063
+total_units,0.76811016
+monetary,0.53086185
+days_since_signup,0.39088124
+avg_basket_value,0.3314716
+age,0.298105
+customer_tenure_days,0.23930572
+loyalty_member,0.09780527
+distinct_categories,0.05081367
